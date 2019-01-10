@@ -1,6 +1,9 @@
 # Welcome to the FAQ's for EDSC
 These FAQ's are intended to prevent assumptions. If you've identified something worthy of inclusion here, please add it.
 
+## Install location for earthdata-search on OS X
+People have had issues installing EDSC in /usr/local... a workaround was to install it within /Users.
+
 ## Docker file sharing for OS X
 After configuring config/database.yml and config/application.yml and executing ./bin/setup after a lot of std output I get the following...
 
