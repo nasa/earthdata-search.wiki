@@ -3,7 +3,7 @@
 Welcome to the earthdata-search wiki!
 
 Earthdata Search is a web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.
-# [NASA](https://en.wikipedia.org/wiki/NASA  presenting attribution media wiki 
+https://github.com/nasa/earthdata-search.wiki.git https://en.wikipedia.org/wiki/NASA  presenting attribution media wiki 
  This is a test of release of MediaWiki 1.39.0-wmf.10 (6139f98). Please report issues you encounter.
 
 See also: test2.wikipedia.org and test.wikidata.org
